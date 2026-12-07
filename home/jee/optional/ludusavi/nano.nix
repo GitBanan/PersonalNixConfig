@@ -15,7 +15,7 @@
           ];
         }
 
-        # Media servers
+        # Home servers
         {
           name = "Home Assistant";
           files = [

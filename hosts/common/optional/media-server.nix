@@ -114,7 +114,7 @@
             QueueingSystemEnabled = false;
             TorrentContentLayout = "Subfolder";
 
-            GlobalMaxSeedingMinutes = 0;  # Modem issues on seeding TODO
+            # GlobalMaxSeedingMinutes = 0;  # Modem issues on seeding
           };
         };
         Core.AutoDeleteAddedTorrentFile = "Never";
