@@ -111,7 +111,10 @@
             GlobalDLSpeedLimit = 10000;
             GlobalUPSpeedLimit = 1000;
             IgnoreLimitsOnLAN = true;
-            QueueingSystemEnabled = false;
+            MaxActiveDownloads = 300;
+            MaxActiveTorrents = 500;
+            MaxActiveUploads = 100;
+            QueueingSystemEnabled = true;
             TorrentContentLayout = "Subfolder";
 
             # GlobalMaxSeedingMinutes = 0;  # Modem issues on seeding
