@@ -6,7 +6,7 @@
   services.chrony = {
     enable = true;
     extraConfig = ''
-      allow 192.168.0.0/24
+      allow 192.168.20.0/24
     '';
   };
 

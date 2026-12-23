@@ -45,8 +45,8 @@
           # Hardware acceleration (Intel/AMD/Nvidia fallback)
           "--device=/dev/dri/renderD128"
 
-          # Size caluclated for ~3 1440p cams
-          "--shm-size=300m"
+          # Size caluclated for 6 cams
+          "--shm-size=370m"
 
           # Pass devices into the container, so Home Assistant can discover and make use of them
           # "--device=/dev/ttyACM0:/dev/ttyACM0"

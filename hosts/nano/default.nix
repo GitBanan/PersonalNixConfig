@@ -36,16 +36,16 @@
     hostName = "nano";
 
     interfaces = {
-      enp2s0 = {
+      enp2s0 = {  # Middle port to router
         ipv4.addresses = [{
           address = "192.168.0.10";
           prefixLength = 24;
         }];
       };
 
-      enp1s0 = {
+      enp1s0 = {  # Corner port to camera switch
         ipv4.addresses = [{
-          address = "192.168.0.20";
+          address = "192.168.20.10";
           prefixLength = 24;
         }];
       };
