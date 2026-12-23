@@ -21,6 +21,7 @@
     ./global
 
     # ./optional/anime.nix
+    ./optional/librewolf.nix
     ./optional/ludusavi
     ./optional/ludusavi/vostro.nix
   ];

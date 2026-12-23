@@ -21,6 +21,7 @@
     ./global
 
     ./optional/android-webcam.nix
+    ./optional/librewolf.nix
     ./optional/ludusavi
     ./optional/ludusavi/desktop.nix
   ];

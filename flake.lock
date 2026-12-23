@@ -349,7 +349,7 @@
     "oisd": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-f3v86Q1Zf8pMfbyhYlrqWG3OS8wVC1KDsbOwAm/yswk=",
+        "narHash": "sha256-nh5GUzSJ7Oq6uSj7k2mo6f+U4+ZHdmCmiOq5C+Zh3/U=",
         "type": "file",
         "url": "https://big.oisd.nl/domainswild"
       },
